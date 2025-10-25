@@ -1,0 +1,636 @@
+#-----------------------------------------------------------
+# Vivado v2016.4 (64-bit)
+# SW Build 1756540 on Mon Jan 23 19:11:23 MST 2017
+# IP Build 1755317 on Mon Jan 23 20:30:07 MST 2017
+# Start of session at: Thu May 15 09:40:43 2025
+# Process ID: 9384
+# Current directory: C:/Users/ileav/OneDrive - Technical University of Cluj-Napoca/YEAR 2 SEM ll/CA/MIPS/MIPS/MIPS.runs/synth_1
+# Command line: vivado.exe -log main.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source main.tcl
+# Log file: C:/Users/ileav/OneDrive - Technical University of Cluj-Napoca/YEAR 2 SEM ll/CA/MIPS/MIPS/MIPS.runs/synth_1/main.vds
+# Journal file: C:/Users/ileav/OneDrive - Technical University of Cluj-Napoca/YEAR 2 SEM ll/CA/MIPS/MIPS/MIPS.runs/synth_1\vivado.jou
+#-----------------------------------------------------------
+source main.tcl -notrace
+Command: synth_design -top main -part xc7a100tcsg324-1
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7a100t'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7a100t'
+INFO: Launching helper process for spawning children vivado processes
+INFO: Helper process launched with PID 6524 
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:04 ; elapsed = 00:00:06 . Memory (MB): peak = 278.555 ; gain = 68.277
+---------------------------------------------------------------------------------
+INFO: [Synth 8-638] synthesizing module 'main' [C:/Users/ileav/OneDrive - Technical University of Cluj-Napoca/YEAR 2 SEM ll/CA/MIPS/MIPS/MIPS.srcs/sources_1/new/main.vhd:17]
+INFO: [Synth 8-3491] module 'mpg' declared at 'C:/Users/ileav/OneDrive - Technical University of Cluj-Napoca/YEAR 2 SEM ll/CA/Lab2/mono_signal/mono_signal.srcs/sources_1/new/mpg.vhd:6' bound to instance 'mpg_instance' of component 'mpg' [C:/Users/ileav/OneDrive - Technical University of Cluj-Napoca/YEAR 2 SEM ll/CA/MIPS/MIPS/MIPS.srcs/sources_1/new/main.vhd:158]
+INFO: [Synth 8-638] synthesizing module 'mpg' [C:/Users/ileav/OneDrive - Technical University of Cluj-Napoca/YEAR 2 SEM ll/CA/Lab2/mono_signal/mono_signal.srcs/sources_1/new/mpg.vhd:14]
+INFO: [Synth 8-256] done synthesizing module 'mpg' (1#1) [C:/Users/ileav/OneDrive - Technical University of Cluj-Napoca/YEAR 2 SEM ll/CA/Lab2/mono_signal/mono_signal.srcs/sources_1/new/mpg.vhd:14]
+INFO: [Synth 8-3491] module 'SSD' declared at 'C:/Users/ileav/OneDrive - Technical University of Cluj-Napoca/YEAR 2 SEM ll/CA/Lab2/mono_signal/mono_signal.srcs/sources_1/new/SSD.vhd:27' bound to instance 'ssd_instance' of component 'SSD' [C:/Users/ileav/OneDrive - Technical University of Cluj-Napoca/YEAR 2 SEM ll/CA/MIPS/MIPS/MIPS.srcs/sources_1/new/main.vhd:165]
+INFO: [Synth 8-638] synthesizing module 'SSD' [C:/Users/ileav/OneDrive - Technical University of Cluj-Napoca/YEAR 2 SEM ll/CA/Lab2/mono_signal/mono_signal.srcs/sources_1/new/SSD.vhd:36]
+INFO: [Synth 8-256] done synthesizing module 'SSD' (2#1) [C:/Users/ileav/OneDrive - Technical University of Cluj-Napoca/YEAR 2 SEM ll/CA/Lab2/mono_signal/mono_signal.srcs/sources_1/new/SSD.vhd:36]
+INFO: [Synth 8-3491] module 'inst_fetch' declared at 'C:/Users/ileav/OneDrive - Technical University of Cluj-Napoca/YEAR 2 SEM ll/CA/MIPS/MIPS/MIPS.srcs/sources_1/new/inst_fetch.vhd:6' bound to instance 'inst_infe' of component 'inst_fetch' [C:/Users/ileav/OneDrive - Technical University of Cluj-Napoca/YEAR 2 SEM ll/CA/MIPS/MIPS/MIPS.srcs/sources_1/new/main.vhd:173]
+INFO: [Synth 8-638] synthesizing module 'inst_fetch' [C:/Users/ileav/OneDrive - Technical University of Cluj-Napoca/YEAR 2 SEM ll/CA/MIPS/MIPS/MIPS.srcs/sources_1/new/inst_fetch.vhd:24]
+INFO: [Synth 8-256] done synthesizing module 'inst_fetch' (3#1) [C:/Users/ileav/OneDrive - Technical University of Cluj-Napoca/YEAR 2 SEM ll/CA/MIPS/MIPS/MIPS.srcs/sources_1/new/inst_fetch.vhd:24]
+INFO: [Synth 8-3491] module 'instr_decode' declared at 'C:/Users/ileav/OneDrive - Technical University of Cluj-Napoca/YEAR 2 SEM ll/CA/MIPS/MIPS/MIPS.srcs/sources_1/new/instr_decode.vhd:6' bound to instance 'inst_id' of component 'instr_decode' [C:/Users/ileav/OneDrive - Technical University of Cluj-Napoca/YEAR 2 SEM ll/CA/MIPS/MIPS/MIPS.srcs/sources_1/new/main.vhd:187]
+INFO: [Synth 8-638] synthesizing module 'instr_decode' [C:/Users/ileav/OneDrive - Technical University of Cluj-Napoca/YEAR 2 SEM ll/CA/MIPS/MIPS/MIPS.srcs/sources_1/new/instr_decode.vhd:25]
+INFO: [Synth 8-3491] module 'reg_file' declared at 'C:/Users/ileav/OneDrive - Technical University of Cluj-Napoca/YEAR 2 SEM ll/CA/MIPS/MIPS/MIPS.srcs/sources_1/new/reg_file.vhd:6' bound to instance 'inst_rf' of component 'reg_file' [C:/Users/ileav/OneDrive - Technical University of Cluj-Napoca/YEAR 2 SEM ll/CA/MIPS/MIPS/MIPS.srcs/sources_1/new/instr_decode.vhd:48]
+INFO: [Synth 8-638] synthesizing module 'reg_file' [C:/Users/ileav/OneDrive - Technical University of Cluj-Napoca/YEAR 2 SEM ll/CA/MIPS/MIPS/MIPS.srcs/sources_1/new/reg_file.vhd:19]
+INFO: [Synth 8-256] done synthesizing module 'reg_file' (4#1) [C:/Users/ileav/OneDrive - Technical University of Cluj-Napoca/YEAR 2 SEM ll/CA/MIPS/MIPS/MIPS.srcs/sources_1/new/reg_file.vhd:19]
+INFO: [Synth 8-256] done synthesizing module 'instr_decode' (5#1) [C:/Users/ileav/OneDrive - Technical University of Cluj-Napoca/YEAR 2 SEM ll/CA/MIPS/MIPS/MIPS.srcs/sources_1/new/instr_decode.vhd:25]
+INFO: [Synth 8-3491] module 'control_unit' declared at 'C:/Users/ileav/OneDrive - Technical University of Cluj-Napoca/YEAR 2 SEM ll/CA/MIPS/MIPS/MIPS.srcs/sources_1/new/control_unit.vhd:6' bound to instance 'inst_cu' of component 'control_unit' [C:/Users/ileav/OneDrive - Technical University of Cluj-Napoca/YEAR 2 SEM ll/CA/MIPS/MIPS/MIPS.srcs/sources_1/new/main.vhd:206]
+INFO: [Synth 8-638] synthesizing module 'control_unit' [C:/Users/ileav/OneDrive - Technical University of Cluj-Napoca/YEAR 2 SEM ll/CA/MIPS/MIPS/MIPS.srcs/sources_1/new/control_unit.vhd:23]
+INFO: [Synth 8-256] done synthesizing module 'control_unit' (6#1) [C:/Users/ileav/OneDrive - Technical University of Cluj-Napoca/YEAR 2 SEM ll/CA/MIPS/MIPS/MIPS.srcs/sources_1/new/control_unit.vhd:23]
+INFO: [Synth 8-3491] module 'exec_unit' declared at 'C:/Users/ileav/OneDrive - Technical University of Cluj-Napoca/YEAR 2 SEM ll/CA/MIPS/MIPS/MIPS.srcs/sources_1/new/exec_unit.vhd:6' bound to instance 'exec_unit_inst' of component 'exec_unit' [C:/Users/ileav/OneDrive - Technical University of Cluj-Napoca/YEAR 2 SEM ll/CA/MIPS/MIPS/MIPS.srcs/sources_1/new/main.vhd:221]
+INFO: [Synth 8-638] synthesizing module 'exec_unit' [C:/Users/ileav/OneDrive - Technical University of Cluj-Napoca/YEAR 2 SEM ll/CA/MIPS/MIPS/MIPS.srcs/sources_1/new/exec_unit.vhd:25]
+INFO: [Synth 8-256] done synthesizing module 'exec_unit' (7#1) [C:/Users/ileav/OneDrive - Technical University of Cluj-Napoca/YEAR 2 SEM ll/CA/MIPS/MIPS/MIPS.srcs/sources_1/new/exec_unit.vhd:25]
+INFO: [Synth 8-3491] module 'memory_unit' declared at 'C:/Users/ileav/OneDrive - Technical University of Cluj-Napoca/YEAR 2 SEM ll/CA/MIPS/MIPS/MIPS.srcs/sources_1/new/memory_unit.vhd:7' bound to instance 'memory_unit_inst' of component 'memory_unit' [C:/Users/ileav/OneDrive - Technical University of Cluj-Napoca/YEAR 2 SEM ll/CA/MIPS/MIPS/MIPS.srcs/sources_1/new/main.vhd:236]
+INFO: [Synth 8-638] synthesizing module 'memory_unit' [C:/Users/ileav/OneDrive - Technical University of Cluj-Napoca/YEAR 2 SEM ll/CA/MIPS/MIPS/MIPS.srcs/sources_1/new/memory_unit.vhd:18]
+INFO: [Synth 8-3491] module 'ram' declared at 'C:/Users/ileav/OneDrive - Technical University of Cluj-Napoca/YEAR 2 SEM ll/CA/MIPS/MIPS/MIPS.srcs/sources_1/new/ram.vhd:6' bound to instance 'ram_instance' of component 'ram' [C:/Users/ileav/OneDrive - Technical University of Cluj-Napoca/YEAR 2 SEM ll/CA/MIPS/MIPS/MIPS.srcs/sources_1/new/memory_unit.vhd:28]
+INFO: [Synth 8-638] synthesizing module 'ram' [C:/Users/ileav/OneDrive - Technical University of Cluj-Napoca/YEAR 2 SEM ll/CA/MIPS/MIPS/MIPS.srcs/sources_1/new/ram.vhd:16]
+INFO: [Synth 8-256] done synthesizing module 'ram' (8#1) [C:/Users/ileav/OneDrive - Technical University of Cluj-Napoca/YEAR 2 SEM ll/CA/MIPS/MIPS/MIPS.srcs/sources_1/new/ram.vhd:16]
+WARNING: [Synth 8-3848] Net alu_res_out in module/entity memory_unit does not have driver. [C:/Users/ileav/OneDrive - Technical University of Cluj-Napoca/YEAR 2 SEM ll/CA/MIPS/MIPS/MIPS.srcs/sources_1/new/memory_unit.vhd:14]
+INFO: [Synth 8-256] done synthesizing module 'memory_unit' (9#1) [C:/Users/ileav/OneDrive - Technical University of Cluj-Napoca/YEAR 2 SEM ll/CA/MIPS/MIPS/MIPS.srcs/sources_1/new/memory_unit.vhd:18]
+WARNING: [Synth 8-614] signal 's_id_out_ext_imm' is read in the process but is not in the sensitivity list [C:/Users/ileav/OneDrive - Technical University of Cluj-Napoca/YEAR 2 SEM ll/CA/MIPS/MIPS/MIPS.srcs/sources_1/new/main.vhd:255]
+WARNING: [Synth 8-614] signal 's_eu_out_alu_res' is read in the process but is not in the sensitivity list [C:/Users/ileav/OneDrive - Technical University of Cluj-Napoca/YEAR 2 SEM ll/CA/MIPS/MIPS/MIPS.srcs/sources_1/new/main.vhd:255]
+WARNING: [Synth 8-614] signal 's_mu_out_mem_data' is read in the process but is not in the sensitivity list [C:/Users/ileav/OneDrive - Technical University of Cluj-Napoca/YEAR 2 SEM ll/CA/MIPS/MIPS/MIPS.srcs/sources_1/new/main.vhd:255]
+WARNING: [Synth 8-614] signal 's_wb_out_wd' is read in the process but is not in the sensitivity list [C:/Users/ileav/OneDrive - Technical University of Cluj-Napoca/YEAR 2 SEM ll/CA/MIPS/MIPS/MIPS.srcs/sources_1/new/main.vhd:255]
+WARNING: [Synth 8-614] signal 's_id_out_ext_imm' is read in the process but is not in the sensitivity list [C:/Users/ileav/OneDrive - Technical University of Cluj-Napoca/YEAR 2 SEM ll/CA/MIPS/MIPS/MIPS.srcs/sources_1/new/main.vhd:269]
+WARNING: [Synth 8-614] signal 's_eu_out_alu_res' is read in the process but is not in the sensitivity list [C:/Users/ileav/OneDrive - Technical University of Cluj-Napoca/YEAR 2 SEM ll/CA/MIPS/MIPS/MIPS.srcs/sources_1/new/main.vhd:269]
+WARNING: [Synth 8-614] signal 's_mu_out_mem_data' is read in the process but is not in the sensitivity list [C:/Users/ileav/OneDrive - Technical University of Cluj-Napoca/YEAR 2 SEM ll/CA/MIPS/MIPS/MIPS.srcs/sources_1/new/main.vhd:269]
+WARNING: [Synth 8-614] signal 's_wb_out_wd' is read in the process but is not in the sensitivity list [C:/Users/ileav/OneDrive - Technical University of Cluj-Napoca/YEAR 2 SEM ll/CA/MIPS/MIPS/MIPS.srcs/sources_1/new/main.vhd:269]
+INFO: [Synth 8-256] done synthesizing module 'main' (10#1) [C:/Users/ileav/OneDrive - Technical University of Cluj-Napoca/YEAR 2 SEM ll/CA/MIPS/MIPS/MIPS.srcs/sources_1/new/main.vhd:17]
+WARNING: [Synth 8-3917] design main has port led[12] driven by constant 0
+WARNING: [Synth 8-3917] design main has port led[11] driven by constant 0
+WARNING: [Synth 8-3917] design main has port led[10] driven by constant 0
+WARNING: [Synth 8-3917] design main has port led[9] driven by constant 0
+WARNING: [Synth 8-3917] design main has port led[8] driven by constant 0
+WARNING: [Synth 8-3331] design memory_unit has unconnected port alu_res_out[15]
+WARNING: [Synth 8-3331] design memory_unit has unconnected port alu_res_out[14]
+WARNING: [Synth 8-3331] design memory_unit has unconnected port alu_res_out[13]
+WARNING: [Synth 8-3331] design memory_unit has unconnected port alu_res_out[12]
+WARNING: [Synth 8-3331] design memory_unit has unconnected port alu_res_out[11]
+WARNING: [Synth 8-3331] design memory_unit has unconnected port alu_res_out[10]
+WARNING: [Synth 8-3331] design memory_unit has unconnected port alu_res_out[9]
+WARNING: [Synth 8-3331] design memory_unit has unconnected port alu_res_out[8]
+WARNING: [Synth 8-3331] design memory_unit has unconnected port alu_res_out[7]
+WARNING: [Synth 8-3331] design memory_unit has unconnected port alu_res_out[6]
+WARNING: [Synth 8-3331] design memory_unit has unconnected port alu_res_out[5]
+WARNING: [Synth 8-3331] design memory_unit has unconnected port alu_res_out[4]
+WARNING: [Synth 8-3331] design memory_unit has unconnected port alu_res_out[3]
+WARNING: [Synth 8-3331] design memory_unit has unconnected port alu_res_out[2]
+WARNING: [Synth 8-3331] design memory_unit has unconnected port alu_res_out[1]
+WARNING: [Synth 8-3331] design memory_unit has unconnected port alu_res_out[0]
+WARNING: [Synth 8-3331] design memory_unit has unconnected port alu_res_in[15]
+WARNING: [Synth 8-3331] design memory_unit has unconnected port alu_res_in[14]
+WARNING: [Synth 8-3331] design memory_unit has unconnected port alu_res_in[13]
+WARNING: [Synth 8-3331] design memory_unit has unconnected port alu_res_in[12]
+WARNING: [Synth 8-3331] design memory_unit has unconnected port alu_res_in[11]
+WARNING: [Synth 8-3331] design memory_unit has unconnected port alu_res_in[10]
+WARNING: [Synth 8-3331] design memory_unit has unconnected port alu_res_in[9]
+WARNING: [Synth 8-3331] design memory_unit has unconnected port alu_res_in[8]
+WARNING: [Synth 8-3331] design memory_unit has unconnected port alu_res_in[7]
+WARNING: [Synth 8-3331] design memory_unit has unconnected port alu_res_in[6]
+WARNING: [Synth 8-3331] design memory_unit has unconnected port alu_res_in[5]
+WARNING: [Synth 8-3331] design memory_unit has unconnected port alu_res_in[4]
+WARNING: [Synth 8-3331] design exec_unit has unconnected port sa
+WARNING: [Synth 8-3331] design instr_decode has unconnected port instr[15]
+WARNING: [Synth 8-3331] design instr_decode has unconnected port instr[14]
+WARNING: [Synth 8-3331] design instr_decode has unconnected port instr[13]
+WARNING: [Synth 8-3331] design main has unconnected port sw[15]
+WARNING: [Synth 8-3331] design main has unconnected port sw[14]
+WARNING: [Synth 8-3331] design main has unconnected port sw[13]
+WARNING: [Synth 8-3331] design main has unconnected port sw[12]
+WARNING: [Synth 8-3331] design main has unconnected port sw[8]
+WARNING: [Synth 8-3331] design main has unconnected port sw[7]
+WARNING: [Synth 8-3331] design main has unconnected port sw[3]
+WARNING: [Synth 8-3331] design main has unconnected port sw[2]
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:05 ; elapsed = 00:00:07 . Memory (MB): peak = 315.824 ; gain = 105.547
+---------------------------------------------------------------------------------
+
+Report Check Netlist: 
++------+------------------+-------+---------+-------+------------------+
+|      |Item              |Errors |Warnings |Status |Description       |
++------+------------------+-------+---------+-------+------------------+
+|1     |multi_driven_nets |      0|        0|Passed |Multi driven nets |
++------+------------------+-------+---------+-------+------------------+
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:05 ; elapsed = 00:00:07 . Memory (MB): peak = 315.824 ; gain = 105.547
+---------------------------------------------------------------------------------
+INFO: [Device 21-403] Loading part xc7a100tcsg324-1
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [C:/Users/ileav/OneDrive - Technical University of Cluj-Napoca/YEAR 2 SEM ll/CA/Nexys_x100.xdc]
+Finished Parsing XDC File [C:/Users/ileav/OneDrive - Technical University of Cluj-Napoca/YEAR 2 SEM ll/CA/Nexys_x100.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [C:/Users/ileav/OneDrive - Technical University of Cluj-Napoca/YEAR 2 SEM ll/CA/Nexys_x100.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/main_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/main_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+Completed Processing XDC Constraints
+
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.009 . Memory (MB): peak = 626.348 ; gain = 0.000
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:12 ; elapsed = 00:00:15 . Memory (MB): peak = 626.348 ; gain = 416.070
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7a100tcsg324-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:12 ; elapsed = 00:00:15 . Memory (MB): peak = 626.348 ; gain = 416.070
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:12 ; elapsed = 00:00:15 . Memory (MB): peak = 626.348 ; gain = 416.070
+---------------------------------------------------------------------------------
+INFO: [Synth 8-5546] ROM "s_rom" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5544] ROM "reg_dst" won't be mapped to Block RAM because address size (3) smaller than threshold (5)
+INFO: [Synth 8-5818] HDL ADVISOR - The operator resource <adder> is shared. To prevent sharing consider applying a KEEP on the output of the operator [C:/Users/ileav/OneDrive - Technical University of Cluj-Napoca/YEAR 2 SEM ll/CA/MIPS/MIPS/MIPS.srcs/sources_1/new/exec_unit.vhd:61]
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:12 ; elapsed = 00:00:15 . Memory (MB): peak = 626.348 ; gain = 416.070
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     16 Bit       Adders := 3     
+	   3 Input     16 Bit       Adders := 1     
++---Registers : 
+	                5 Bit    Registers := 3     
++---Muxes : 
+	 257 Input     16 Bit        Muxes := 1     
+	   2 Input     16 Bit        Muxes := 4     
+	   7 Input     16 Bit        Muxes := 1     
+	   8 Input      8 Bit        Muxes := 1     
+	   2 Input      3 Bit        Muxes := 1     
+	  12 Input      3 Bit        Muxes := 1     
+	   2 Input      1 Bit        Muxes := 1     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Hierarchical Component Statistics 
+---------------------------------------------------------------------------------
+Hierarchical RTL Component report 
+Module main 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     16 Bit       Adders := 1     
++---Muxes : 
+	   2 Input     16 Bit        Muxes := 1     
+Module mpg 
+Detailed RTL Component Info : 
++---Registers : 
+	                5 Bit    Registers := 3     
+Module SSD 
+Detailed RTL Component Info : 
++---Muxes : 
+	   8 Input      8 Bit        Muxes := 1     
+Module inst_fetch 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     16 Bit       Adders := 1     
++---Muxes : 
+	 257 Input     16 Bit        Muxes := 1     
+	   2 Input     16 Bit        Muxes := 2     
+Module instr_decode 
+Detailed RTL Component Info : 
++---Muxes : 
+	   2 Input      3 Bit        Muxes := 1     
+Module control_unit 
+Detailed RTL Component Info : 
++---Muxes : 
+	   2 Input      1 Bit        Muxes := 1     
+Module exec_unit 
+Detailed RTL Component Info : 
++---Adders : 
+	   3 Input     16 Bit       Adders := 1     
+	   2 Input     16 Bit       Adders := 1     
++---Muxes : 
+	   2 Input     16 Bit        Muxes := 1     
+	   7 Input     16 Bit        Muxes := 1     
+	  12 Input      3 Bit        Muxes := 1     
+---------------------------------------------------------------------------------
+Finished RTL Hierarchical Component Statistics
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 240 (col length:80)
+BRAMs: 270 (col length: RAMB18 80 RAMB36 40)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-3917] design main has port led[15] driven by constant 0
+WARNING: [Synth 8-3917] design main has port led[14] driven by constant 0
+WARNING: [Synth 8-3917] design main has port led[13] driven by constant 0
+WARNING: [Synth 8-3917] design main has port led[12] driven by constant 0
+WARNING: [Synth 8-3917] design main has port led[11] driven by constant 0
+WARNING: [Synth 8-3917] design main has port led[10] driven by constant 0
+WARNING: [Synth 8-3917] design main has port led[9] driven by constant 0
+WARNING: [Synth 8-3917] design main has port led[8] driven by constant 0
+WARNING: [Synth 8-3917] design main has port led[6] driven by constant 0
+WARNING: [Synth 8-3917] design main has port led[5] driven by constant 0
+WARNING: [Synth 8-3917] design main has port led[4] driven by constant 0
+WARNING: [Synth 8-3917] design main has port led[3] driven by constant 0
+WARNING: [Synth 8-3917] design main has port led[2] driven by constant 0
+WARNING: [Synth 8-3917] design main has port led[1] driven by constant 0
+WARNING: [Synth 8-3331] design main has unconnected port sw[15]
+WARNING: [Synth 8-3331] design main has unconnected port sw[14]
+WARNING: [Synth 8-3331] design main has unconnected port sw[13]
+WARNING: [Synth 8-3331] design main has unconnected port sw[12]
+WARNING: [Synth 8-3331] design main has unconnected port sw[8]
+WARNING: [Synth 8-3331] design main has unconnected port sw[7]
+WARNING: [Synth 8-3331] design main has unconnected port sw[3]
+WARNING: [Synth 8-3331] design main has unconnected port sw[2]
+WARNING: [Synth 8-3332] Sequential element (mpg_instance/s_diff1_out_reg[4]) is unused and will be removed from module main.
+WARNING: [Synth 8-3332] Sequential element (mpg_instance/s_diff1_out_reg[3]) is unused and will be removed from module main.
+WARNING: [Synth 8-3332] Sequential element (mpg_instance/s_diff1_out_reg[2]) is unused and will be removed from module main.
+WARNING: [Synth 8-3332] Sequential element (mpg_instance/s_diff2_out_reg[4]) is unused and will be removed from module main.
+WARNING: [Synth 8-3332] Sequential element (mpg_instance/s_diff2_out_reg[3]) is unused and will be removed from module main.
+WARNING: [Synth 8-3332] Sequential element (mpg_instance/s_diff2_out_reg[2]) is unused and will be removed from module main.
+WARNING: [Synth 8-3332] Sequential element (mpg_instance/s_diff3_out_reg[4]) is unused and will be removed from module main.
+WARNING: [Synth 8-3332] Sequential element (mpg_instance/s_diff3_out_reg[3]) is unused and will be removed from module main.
+WARNING: [Synth 8-3332] Sequential element (mpg_instance/s_diff3_out_reg[2]) is unused and will be removed from module main.
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:13 ; elapsed = 00:00:17 . Memory (MB): peak = 626.348 ; gain = 416.070
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP and Shift Register Reporting
+---------------------------------------------------------------------------------
+
+Distributed RAM: Preliminary Mapping  Report (see note below)
++------------+-----------------------------------------+-----------+----------------------+-----------------+
+|Module Name | RTL Object                              | Inference | Size (Depth x Width) | Primitives      | 
++------------+-----------------------------------------+-----------+----------------------+-----------------+
+|main        | inst_id/inst_rf/rf_reg                  | Implied   | 8 x 16               | RAM32M x 6      | 
+|main        | memory_unit_inst/ram_instance/s_ram_reg | Implied   | 16 x 16              | RAM16X1S x 16   | 
++------------+-----------------------------------------+-----------+----------------------+-----------------+
+
+Note: The table above is a preliminary report that shows the Distributed RAMs at the current stage of the synthesis flow. Some Distributed RAMs may be reimplemented as non Distributed RAM primitives later in the synthesis flow. Multiple instantiated RAMs are reported only once.
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP and Shift Register Reporting
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:20 ; elapsed = 00:00:24 . Memory (MB): peak = 626.348 ; gain = 416.070
+---------------------------------------------------------------------------------
+Found timing loop:
+     0: i_1/i_117/O (BUF)
+     1: i_1/i_117/I (BUF)
+     2: i_1/i_116/Z (MUX1)
+     3: i_1/i_116/A (MUX1)
+     4: i_1/i_950/O[0] (CARRY4)
+     5: i_1/i_950/S[0] (CARRY4)
+     6: i_1/i_117/O (BUF)
+CRITICAL WARNING: [Synth 8-295] found timing loop. [C:/Users/ileav/OneDrive - Technical University of Cluj-Napoca/YEAR 2 SEM ll/CA/MIPS/MIPS/MIPS.srcs/sources_1/new/exec_unit.vhd:36]
+Inferred a: "set_disable_timing -from I -to O i_1/i_117"
+Found timing loop:
+     0: i_1/\exec_unit_inst/i_20 /O (GATE_2_6_XOR)
+     1: i_1/\exec_unit_inst/i_20 /I0 (GATE_2_6_XOR)
+     2: i_1/i_125/O (BUF)
+     3: i_1/i_125/I (BUF)
+     4: i_1/i_124/Z (MUX1)
+     5: i_1/i_124/A (MUX1)
+     6: i_1/i_949/O[0] (CARRY4)
+     7: i_1/i_949/S[0] (CARRY4)
+     8: i_1/\exec_unit_inst/i_20 /O (GATE_2_6_XOR)
+CRITICAL WARNING: [Synth 8-295] found timing loop. [C:/Users/ileav/OneDrive - Technical University of Cluj-Napoca/YEAR 2 SEM ll/CA/MIPS/MIPS/MIPS.srcs/sources_1/new/exec_unit.vhd:36]
+Inferred a: "set_disable_timing -from I0 -to O i_1/\exec_unit_inst/i_20 "
+Found timing loop:
+     0: i_1/\exec_unit_inst/i_16 /O (GATE_2_6_XOR)
+     1: i_1/\exec_unit_inst/i_16 /I0 (GATE_2_6_XOR)
+     2: i_1/i_133/O (BUF)
+     3: i_1/i_133/I (BUF)
+     4: i_1/i_132/Z (MUX1)
+     5: i_1/i_132/A (MUX1)
+     6: i_1/i_948/O[0] (CARRY4)
+     7: i_1/i_948/S[0] (CARRY4)
+     8: i_1/\exec_unit_inst/i_16 /O (GATE_2_6_XOR)
+CRITICAL WARNING: [Synth 8-295] found timing loop. [C:/Users/ileav/OneDrive - Technical University of Cluj-Napoca/YEAR 2 SEM ll/CA/MIPS/MIPS/MIPS.srcs/sources_1/new/exec_unit.vhd:36]
+Inferred a: "set_disable_timing -from I0 -to O i_1/\exec_unit_inst/i_16 "
+Found timing loop:
+     0: i_1/\exec_unit_inst/i_17 /O (GATE_2_6_XOR)
+     1: i_1/\exec_unit_inst/i_17 /I0 (GATE_2_6_XOR)
+     2: i_1/i_131/O (BUF)
+     3: i_1/i_131/I (BUF)
+     4: i_1/i_130/Z (MUX1)
+     5: i_1/i_130/A (MUX1)
+     6: i_1/i_948/O[1] (CARRY4)
+     7: i_1/i_948/S[1] (CARRY4)
+     8: i_1/\exec_unit_inst/i_17 /O (GATE_2_6_XOR)
+CRITICAL WARNING: [Synth 8-295] found timing loop. [C:/Users/ileav/OneDrive - Technical University of Cluj-Napoca/YEAR 2 SEM ll/CA/MIPS/MIPS/MIPS.srcs/sources_1/new/exec_unit.vhd:36]
+Inferred a: "set_disable_timing -from I0 -to O i_1/\exec_unit_inst/i_17 "
+Found timing loop:
+     0: i_1/\exec_unit_inst/i_18 /O (GATE_2_6_XOR)
+     1: i_1/\exec_unit_inst/i_18 /I0 (GATE_2_6_XOR)
+     2: i_1/i_129/O (BUF)
+     3: i_1/i_129/I (BUF)
+     4: i_1/i_128/Z (MUX1)
+     5: i_1/i_128/A (MUX1)
+     6: i_1/i_948/O[2] (CARRY4)
+     7: i_1/i_948/S[2] (CARRY4)
+     8: i_1/\exec_unit_inst/i_18 /O (GATE_2_6_XOR)
+CRITICAL WARNING: [Synth 8-295] found timing loop. [C:/Users/ileav/OneDrive - Technical University of Cluj-Napoca/YEAR 2 SEM ll/CA/MIPS/MIPS/MIPS.srcs/sources_1/new/exec_unit.vhd:36]
+Inferred a: "set_disable_timing -from I0 -to O i_1/\exec_unit_inst/i_18 "
+Found timing loop:
+     0: i_1/\exec_unit_inst/i_19 /O (GATE_2_6_XOR)
+     1: i_1/\exec_unit_inst/i_19 /I0 (GATE_2_6_XOR)
+     2: i_1/i_127/O (BUF)
+     3: i_1/i_127/I (BUF)
+     4: i_1/i_126/Z (MUX1)
+     5: i_1/i_126/A (MUX1)
+     6: i_1/i_948/O[3] (CARRY4)
+     7: i_1/i_948/S[3] (CARRY4)
+     8: i_1/\exec_unit_inst/i_19 /O (GATE_2_6_XOR)
+CRITICAL WARNING: [Synth 8-295] found timing loop. [C:/Users/ileav/OneDrive - Technical University of Cluj-Napoca/YEAR 2 SEM ll/CA/MIPS/MIPS/MIPS.srcs/sources_1/new/exec_unit.vhd:36]
+Inferred a: "set_disable_timing -from I0 -to O i_1/\exec_unit_inst/i_19 "
+Found timing loop:
+     0: i_1/\exec_unit_inst/i_21 /O (GATE_2_6_XOR)
+     1: i_1/\exec_unit_inst/i_21 /I0 (GATE_2_6_XOR)
+     2: i_1/i_123/O (BUF)
+     3: i_1/i_123/I (BUF)
+     4: i_1/i_122/Z (MUX1)
+     5: i_1/i_122/A (MUX1)
+     6: i_1/i_949/O[1] (CARRY4)
+     7: i_1/i_949/S[1] (CARRY4)
+     8: i_1/\exec_unit_inst/i_21 /O (GATE_2_6_XOR)
+CRITICAL WARNING: [Synth 8-295] found timing loop. [C:/Users/ileav/OneDrive - Technical University of Cluj-Napoca/YEAR 2 SEM ll/CA/MIPS/MIPS/MIPS.srcs/sources_1/new/exec_unit.vhd:36]
+Inferred a: "set_disable_timing -from I0 -to O i_1/\exec_unit_inst/i_21 "
+Found timing loop:
+     0: i_1/\exec_unit_inst/i_22 /O (GATE_2_6_XOR)
+     1: i_1/\exec_unit_inst/i_22 /I0 (GATE_2_6_XOR)
+     2: i_1/i_121/O (BUF)
+     3: i_1/i_121/I (BUF)
+     4: i_1/i_120/Z (MUX1)
+     5: i_1/i_120/A (MUX1)
+     6: i_1/i_949/O[2] (CARRY4)
+     7: i_1/i_949/S[2] (CARRY4)
+     8: i_1/\exec_unit_inst/i_22 /O (GATE_2_6_XOR)
+CRITICAL WARNING: [Synth 8-295] found timing loop. [C:/Users/ileav/OneDrive - Technical University of Cluj-Napoca/YEAR 2 SEM ll/CA/MIPS/MIPS/MIPS.srcs/sources_1/new/exec_unit.vhd:36]
+Inferred a: "set_disable_timing -from I0 -to O i_1/\exec_unit_inst/i_22 "
+Found timing loop:
+     0: i_1/i_119/O (BUF)
+     1: i_1/i_119/I (BUF)
+     2: i_1/i_118/Z (MUX1)
+     3: i_1/i_118/A (MUX1)
+     4: i_1/i_949/O[3] (CARRY4)
+     5: i_1/i_949/S[3] (CARRY4)
+     6: i_1/i_119/O (BUF)
+CRITICAL WARNING: [Synth 8-295] found timing loop. [C:/Users/ileav/OneDrive - Technical University of Cluj-Napoca/YEAR 2 SEM ll/CA/MIPS/MIPS/MIPS.srcs/sources_1/new/exec_unit.vhd:36]
+Inferred a: "set_disable_timing -from I -to O i_1/i_119"
+Found timing loop:
+     0: i_1/i_115/O (BUF)
+     1: i_1/i_115/I (BUF)
+     2: i_1/i_114/Z (MUX1)
+     3: i_1/i_114/A (MUX1)
+     4: i_1/i_950/O[1] (CARRY4)
+     5: i_1/i_950/S[1] (CARRY4)
+     6: i_1/i_115/O (BUF)
+CRITICAL WARNING: [Synth 8-295] found timing loop. [C:/Users/ileav/OneDrive - Technical University of Cluj-Napoca/YEAR 2 SEM ll/CA/MIPS/MIPS/MIPS.srcs/sources_1/new/exec_unit.vhd:36]
+Inferred a: "set_disable_timing -from I -to O i_1/i_115"
+Found timing loop:
+     0: i_1/i_113/O (BUF)
+     1: i_1/i_113/I (BUF)
+     2: i_1/i_112/Z (MUX1)
+     3: i_1/i_112/A (MUX1)
+     4: i_1/i_950/O[2] (CARRY4)
+     5: i_1/i_950/S[2] (CARRY4)
+     6: i_1/i_113/O (BUF)
+CRITICAL WARNING: [Synth 8-295] found timing loop. [C:/Users/ileav/OneDrive - Technical University of Cluj-Napoca/YEAR 2 SEM ll/CA/MIPS/MIPS/MIPS.srcs/sources_1/new/exec_unit.vhd:36]
+Inferred a: "set_disable_timing -from I -to O i_1/i_113"
+Found timing loop:
+     0: i_1/i_110/Z (MUX1)
+     1: i_1/i_110/A (MUX1)
+     2: i_1/i_950/O[3] (CARRY4)
+     3: i_1/i_950/S[3] (CARRY4)
+     4: i_1/i_111/O (BUF)
+     5: i_1/i_111/I (BUF)
+     6: i_1/i_110/Z (MUX1)
+CRITICAL WARNING: [Synth 8-295] found timing loop. [C:/Users/ileav/OneDrive - Technical University of Cluj-Napoca/YEAR 2 SEM ll/CA/MIPS/MIPS/MIPS.srcs/sources_1/new/exec_unit.vhd:36]
+Inferred a: "set_disable_timing -from A -to Z i_1/i_110"
+Found timing loop:
+     0: i_1/i_951/O[0] (CARRY4)
+     1: i_1/i_951/S[0] (CARRY4)
+     2: i_1/i_109/O (BUF)
+     3: i_1/i_109/I (BUF)
+     4: i_1/i_108/Z (MUX1)
+     5: i_1/i_108/A (MUX1)
+     6: i_1/i_951/O[0] (CARRY4)
+CRITICAL WARNING: [Synth 8-295] found timing loop. [C:/Users/ileav/OneDrive - Technical University of Cluj-Napoca/YEAR 2 SEM ll/CA/MIPS/MIPS/MIPS.srcs/sources_1/new/exec_unit.vhd:36]
+Inferred a: "set_disable_timing -from S[0] -to O[0] i_1/i_951"
+Found timing loop:
+     0: i_1/i_951/O[1] (CARRY4)
+     1: i_1/i_951/S[1] (CARRY4)
+     2: i_1/i_107/O (BUF)
+     3: i_1/i_107/I (BUF)
+     4: i_1/i_106/Z (MUX1)
+     5: i_1/i_106/A (MUX1)
+     6: i_1/i_951/O[1] (CARRY4)
+CRITICAL WARNING: [Synth 8-295] found timing loop. [C:/Users/ileav/OneDrive - Technical University of Cluj-Napoca/YEAR 2 SEM ll/CA/MIPS/MIPS/MIPS.srcs/sources_1/new/exec_unit.vhd:36]
+Inferred a: "set_disable_timing -from S[1] -to O[1] i_1/i_951"
+Found timing loop:
+     0: i_1/i_951/O[2] (CARRY4)
+     1: i_1/i_951/S[2] (CARRY4)
+     2: i_1/i_105/O (BUF)
+     3: i_1/i_105/I (BUF)
+     4: i_1/i_104/Z (MUX1)
+     5: i_1/i_104/A (MUX1)
+     6: i_1/i_951/O[2] (CARRY4)
+CRITICAL WARNING: [Synth 8-295] found timing loop. [C:/Users/ileav/OneDrive - Technical University of Cluj-Napoca/YEAR 2 SEM ll/CA/MIPS/MIPS/MIPS.srcs/sources_1/new/exec_unit.vhd:36]
+Inferred a: "set_disable_timing -from S[2] -to O[2] i_1/i_951"
+Found timing loop:
+     0: i_1/i_951/O[3] (CARRY4)
+     1: i_1/i_951/S[3] (CARRY4)
+     2: i_1/i_103/O (BUF)
+     3: i_1/i_103/I (BUF)
+     4: i_1/i_102/Z (MUX1)
+     5: i_1/i_102/A (MUX1)
+     6: i_1/i_951/O[3] (CARRY4)
+CRITICAL WARNING: [Synth 8-295] found timing loop. [C:/Users/ileav/OneDrive - Technical University of Cluj-Napoca/YEAR 2 SEM ll/CA/MIPS/MIPS/MIPS.srcs/sources_1/new/exec_unit.vhd:36]
+Inferred a: "set_disable_timing -from S[3] -to O[3] i_1/i_951"
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:22 ; elapsed = 00:00:25 . Memory (MB): peak = 632.258 ; gain = 421.980
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-326] inferred exception to break timing loop: 'set_false_path -through i_32/O[0]'
+WARNING: [Synth 8-326] inferred exception to break timing loop: 'set_false_path -through i_32/O[1]'
+WARNING: [Synth 8-326] inferred exception to break timing loop: 'set_false_path -through i_32/O[2]'
+WARNING: [Synth 8-326] inferred exception to break timing loop: 'set_false_path -through i_32/O[3]'
+WARNING: [Synth 8-326] inferred exception to break timing loop: 'set_false_path -through i_33/O[0]'
+WARNING: [Synth 8-326] inferred exception to break timing loop: 'set_false_path -through i_33/O[1]'
+WARNING: [Synth 8-326] inferred exception to break timing loop: 'set_false_path -through i_33/O[2]'
+WARNING: [Synth 8-326] inferred exception to break timing loop: 'set_false_path -through i_33/O[3]'
+WARNING: [Synth 8-326] inferred exception to break timing loop: 'set_false_path -through i_34/O[0]'
+WARNING: [Synth 8-326] inferred exception to break timing loop: 'set_false_path -through i_34/O[1]'
+WARNING: [Synth 8-326] inferred exception to break timing loop: 'set_false_path -through i_34/O[2]'
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:22 ; elapsed = 00:00:25 . Memory (MB): peak = 632.258 ; gain = 421.980
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:22 ; elapsed = 00:00:26 . Memory (MB): peak = 632.258 ; gain = 421.980
+---------------------------------------------------------------------------------
+
+Report Check Netlist: 
++------+------------------+-------+---------+-------+------------------+
+|      |Item              |Errors |Warnings |Status |Description       |
++------+------------------+-------+---------+-------+------------------+
+|1     |multi_driven_nets |      0|        0|Passed |Multi driven nets |
++------+------------------+-------+---------+-------+------------------+
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:22 ; elapsed = 00:00:26 . Memory (MB): peak = 632.258 ; gain = 421.980
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+WARNING: [Synth 8-326] inferred exception to break timing loop: 'set_false_path -through \cat_OBUF[6]_inst_i_171 /O[3]'
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:22 ; elapsed = 00:00:26 . Memory (MB): peak = 632.258 ; gain = 421.980
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:22 ; elapsed = 00:00:26 . Memory (MB): peak = 632.258 ; gain = 421.980
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:22 ; elapsed = 00:00:26 . Memory (MB): peak = 632.258 ; gain = 421.980
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:22 ; elapsed = 00:00:26 . Memory (MB): peak = 632.258 ; gain = 421.980
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+---------+------+
+|      |Cell     |Count |
++------+---------+------+
+|1     |BUFG     |     1|
+|2     |CARRY4   |    22|
+|3     |LUT1     |    24|
+|4     |LUT2     |    30|
+|5     |LUT3     |    58|
+|6     |LUT4     |    47|
+|7     |LUT5     |    23|
+|8     |LUT6     |   135|
+|9     |RAM16X1S |    16|
+|10    |RAM32M   |     6|
+|11    |FDCE     |    24|
+|12    |FDRE     |    22|
+|13    |IBUF     |    11|
+|14    |OBUF     |    31|
++------+---------+------+
+
+Report Instance Areas: 
++------+-------------------+-------------+------+
+|      |Instance           |Module       |Cells |
++------+-------------------+-------------+------+
+|1     |top                |             |   450|
+|2     |  exec_unit_inst   |exec_unit    |     4|
+|3     |  inst_id          |instr_decode |   107|
+|4     |    inst_rf        |reg_file     |   107|
+|5     |  inst_infe        |inst_fetch   |   180|
+|6     |  memory_unit_inst |memory_unit  |    30|
+|7     |    ram_instance   |ram__8       |    30|
+|8     |  mpg_instance     |mpg          |    86|
++------+-------------------+-------------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:22 ; elapsed = 00:00:26 . Memory (MB): peak = 632.258 ; gain = 421.980
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 16 critical warnings and 43 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:13 ; elapsed = 00:00:17 . Memory (MB): peak = 632.258 ; gain = 111.457
+Synthesis Optimization Complete : Time (s): cpu = 00:00:22 ; elapsed = 00:00:26 . Memory (MB): peak = 632.258 ; gain = 421.980
+INFO: [Project 1-571] Translating synthesized netlist
+INFO: [Netlist 29-17] Analyzing 55 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 22 instances were transformed.
+  RAM16X1S => RAM32X1S (RAMS32): 16 instances
+  RAM32M => RAM32M (RAMD32, RAMD32, RAMD32, RAMD32, RAMD32, RAMD32, RAMS32, RAMS32): 6 instances
+
+INFO: [Common 17-83] Releasing license: Synthesis
+54 Infos, 97 Warnings, 16 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:22 ; elapsed = 00:00:24 . Memory (MB): peak = 632.258 ; gain = 421.980
+INFO: [Common 17-1381] The checkpoint 'C:/Users/ileav/OneDrive - Technical University of Cluj-Napoca/YEAR 2 SEM ll/CA/MIPS/MIPS/MIPS.runs/synth_1/main.dcp' has been generated.
+report_utilization: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.046 . Memory (MB): peak = 632.258 ; gain = 0.000
+INFO: [Common 17-206] Exiting Vivado at Thu May 15 09:41:12 2025...
